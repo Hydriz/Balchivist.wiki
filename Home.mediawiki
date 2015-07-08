@@ -1,4 +1,0 @@
-Welcome to the documentation for the Wikimedia public data dumps archiving project!
-
-== Useful pages ==
-* [[Mirrors]] - Websites that you can download the public data dumps from
